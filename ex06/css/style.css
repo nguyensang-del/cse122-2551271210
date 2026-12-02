@@ -1,0 +1,92 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&subset=vietnamese&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  background: #FAF3E0;
+  font-family: "Noto Serif", "Times New Roman", Times, "DejaVu Serif", serif;
+  line-height: 1.5;
+}
+
+.trang {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 22px;
+  font-size: 26px;
+  color: #E65100;
+  text-align: center;
+}
+
+/* Bố cục 2 cột */
+.bo-cuc {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+}
+
+.cot-anh {
+  align-self: center;
+}
+
+.cot-anh img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Bảng dữ liệu */
+table {
+  width: 100%;
+  background: #FFFFFF;
+  border-collapse: collapse;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+thead th {
+  padding: 9px 12px;
+  background: #E65100;
+  color: #FFFFFF;
+  font-weight: bold;
+  text-align: left;
+}
+
+tbody td {
+  padding: 9px 12px;
+  text-align: left;
+  border-bottom: 1px solid #E0D6C2;
+}
+
+/* Cột STT */
+th:first-child,
+td:first-child {
+  width: 60px;
+  text-align: center;
+}
+
+/* Dòng xen kẽ */
+tbody tr:nth-child(odd) {
+  background: #FFFFFF;
+}
+
+tbody tr:nth-child(even) {
+  background: #FDF8EF;
+}
+
+@media (max-width: 600px) {
+  .bo-cuc {
+    grid-template-columns: 1fr;
+  }
+
+  .cot-anh img {
+    margin: 0 auto;
+  }
+}
