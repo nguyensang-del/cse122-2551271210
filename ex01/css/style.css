@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&subset=vietnamese&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  background: #ffffff;
+  font-family: "Noto Serif", "Times New Roman", Times, "DejaVu Serif", serif;
+  line-height: 1.9;
+}
+
+/* Khung bài */
+.khung-bai {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 18px 18px 22px;
+  background: #FFFDE7;
+  border: 1px solid #9E9E9E;
+  text-align: center;
+}
+
+/* Tiêu đề BỐN MÙA */
+.khung-bai h1 {
+  margin: 0 0 20px;
+  padding: 6px 10px;
+  background: #FFD9E6;
+  color: #D40000;
+  font-size: 26px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Các khổ thơ */
+.khung-bai p {
+  margin: 0;
+  font-size: 15px;
+  font-style: italic;
+  text-align: center;
+}
+
+.kho-1,
+.kho-3 {
+  color: #0033CC;
+}
+
+.kho-2 {
+  color: #D40000;
+}
+
+/* Đường ngăn khổ */
+.khung-bai hr {
+  width: 55%;
+  margin: 16px auto;
+  border: 0;
+  border-top: 1px solid #0033CC;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 16px 10px;
+  }
+
+  .khung-bai hr {
+    width: 70%;
+  }
+}
