@@ -1,0 +1,185 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,700;1,400&subset=vietnamese&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  background: #e8eef7;
+  font-family: "Noto Sans", Arial, "Segoe UI", Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #222222;
+}
+
+.cong-tt {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #ffffff;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Đầu cổng */
+.dau-cong {
+  padding: 14px 22px;
+  border-bottom: 3px solid #1668C1;
+}
+
+.dau-cong h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #1668C1;
+}
+
+/* Bố cục: menu dọc + nội dung */
+.bo-cuc {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+}
+
+/* Menu dọc bên trái */
+.menu-doc {
+  padding: 18px 16px;
+  background: #f3f6fb;
+  border-right: 1px solid #e1e7f0;
+}
+
+.nhan-menu {
+  margin: 0 0 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #666666;
+}
+
+.menu-doc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu-doc li {
+  margin-bottom: 6px;
+}
+
+.menu-doc a {
+  color: #1668C1;
+  text-decoration: none;
+}
+
+.menu-doc a:hover,
+.menu-doc a:focus-visible {
+  text-decoration: underline;
+}
+
+/* Nội dung chính */
+.noi-dung {
+  padding: 18px 22px 8px;
+}
+
+.chuyen-muc {
+  margin-bottom: 26px;
+  scroll-margin-top: 12px;
+}
+
+.chuyen-muc h2 {
+  margin: 0 0 6px;
+  padding: 7px 12px;
+  background: #1668C1;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Bài viết: chữ bên trái, ảnh 140px bên phải */
+.bai-viet {
+  display: grid;
+  grid-template-columns: 1fr 140px;
+  gap: 16px;
+  align-items: start;
+  padding: 12px 0;
+  border-bottom: 1px solid #ececec;
+}
+
+.bai-viet h3 {
+  margin: 0 0 4px;
+  font-size: 14px;
+}
+
+.bai-viet h3 a {
+  color: #1668C1;
+  text-decoration: none;
+}
+
+.bai-viet h3 a:hover,
+.bai-viet h3 a:focus-visible {
+  text-decoration: underline;
+}
+
+.bai-viet p {
+  margin: 0;
+  font-size: 13px;
+  color: #333333;
+}
+
+.bai-viet img {
+  display: block;
+  width: 140px;
+  height: 92px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* Liên kết Về đầu trang */
+.ve-dau-trang {
+  margin: 8px 0 0;
+  text-align: right;
+  font-size: 12px;
+}
+
+.ve-dau-trang a {
+  color: #1668C1;
+}
+
+@media (max-width: 640px) {
+  .bo-cuc {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-doc {
+    border-right: 0;
+    border-bottom: 1px solid #e1e7f0;
+  }
+
+  .menu-doc ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+  }
+
+  .menu-doc li {
+    margin: 0;
+  }
+
+  .noi-dung {
+    padding: 14px 14px 4px;
+  }
+
+  .bai-viet {
+    grid-template-columns: 1fr 100px;
+  }
+
+  .bai-viet img {
+    width: 100px;
+    height: 70px;
+  }
+}
