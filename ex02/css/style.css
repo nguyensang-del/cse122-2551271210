@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&subset=vietnamese&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  background: #eef0f3;
+  font-family: "Noto Serif", "Times New Roman", Times, "DejaVu Serif", serif;
+  line-height: 1.6;
+}
+
+/* Khung quảng cáo */
+.banner {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 28px 36px;
+  color: #ffffff;
+  background: linear-gradient(160deg, #C9A227, #A8861B);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Giữ ảnh nổi nằm gọn trong khung */
+.banner::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* Tiêu đề trích dẫn */
+.banner h1 {
+  margin: 0 0 14px;
+  font-size: 26px;
+  color: #ffffff;
+  text-align: center;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* Các đoạn văn */
+.banner p {
+  margin: 0 0 14px;
+  font-size: 15px;
+  color: #ffffff;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Ảnh Trường Thành */
+.anh-noi {
+  float: right;
+  width: 260px;
+  border: 3px solid rgba(255, 255, 255, 0.85);
+  margin: 0 0 14px 18px;
+  border-radius: 4px;
+}
+
+/* Màn hình nhỏ */
+@media (max-width: 600px) {
+  body {
+    padding: 16px 10px;
+  }
+
+  .banner {
+    padding: 20px 18px;
+  }
+
+  .anh-noi {
+    float: none;
+    display: block;
+    width: 100%;
+    margin: 0 0 14px;
+  }
+}
