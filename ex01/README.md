@@ -1,3 +1,15 @@
+# Bài 01: Trang thơ "Bốn mùa"
+
+Bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)** — Trường Đại học Thủy lợi (TLU).
+
+## Mục tiêu & Đặc tả kỹ thuật
+
+- Cấu trúc HTML5 ngữ nghĩa, thẻ nội dung `640px` căn giữa.
+- Tiêu đề full-bleed, phân đoạn thơ rõ ràng với `<hr>` và Flexbox.
+- Hỗ trợ Responsive mobile và Dark Mode tự động.
+
+## Cấu trúc thư mục
+
 ex01/
 ├── index.html
 ├── css/
