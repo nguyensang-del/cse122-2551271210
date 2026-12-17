@@ -1,0 +1,110 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,700;1,400&subset=vietnamese&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: #eef0f5;
+  font-family: "Noto Sans", Arial, "Segoe UI", Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #222222;
+}
+
+/* Khung trang */
+.khung-km {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #FFFFFF;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Dải tiêu đề chính */
+.khung-km header {
+  padding: 14px;
+  background: #C8102E;
+  color: #FFFFFF;
+  text-align: center;
+}
+
+.khung-km h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+/* Dải tiêu đề phụ */
+.dai-phu {
+  padding: 7px;
+  background: #FBE3E8;
+  color: #C8102E;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Thân trang chia 2 cột, vạch dọc ở giữa */
+.than-trang {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 24px 0;
+}
+
+.cot-trai,
+.cot-phai {
+  padding: 0 28px;
+}
+
+.cot-phai {
+  border-left: 1px solid #d9d9d9;
+}
+
+.cot-trai::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* Ảnh nổi góc phải trên */
+.anh-sp {
+  float: right;
+  width: 150px;
+  margin: 0 0 12px 14px;
+}
+
+/* Tiêu đề mục */
+.than-trang h2 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  color: #C8102E;
+}
+
+.than-trang ul {
+  margin: 0 0 16px;
+  padding-left: 20px;
+}
+
+.than-trang li {
+  margin-bottom: 6px;
+}
+
+@media (max-width: 640px) {
+  .than-trang {
+    grid-template-columns: 1fr;
+    row-gap: 8px;
+  }
+
+  .cot-trai,
+  .cot-phai {
+    padding: 0 18px;
+  }
+
+  .cot-phai {
+    border-left: 0;
+    border-top: 1px solid #d9d9d9;
+    padding-top: 18px;
+  }
+}

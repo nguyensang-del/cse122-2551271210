@@ -1,0 +1,185 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,700;1,400&subset=vietnamese&display=swap");
+
+:root {
+  color-scheme: light dark;
+  --page: #eef2f6;
+  --surface: #ffffff;
+  --text: #1f2937;
+  --label: #334155;
+  --border: #cbd5e1;
+  --muted: #e2e8f0;
+  --primary: #0f766e;
+  --on-primary: #ffffff;
+  --focus: #0f766e;
+  --shadow: rgba(15, 23, 42, 0.18);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0f172a;
+    --surface: #1e293b;
+    --text: #e2e8f0;
+    --label: #cbd5e1;
+    --border: #64748b;
+    --muted: #334155;
+    --focus: #2dd4bf;
+    --shadow: rgba(0, 0, 0, 0.45);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  background: var(--page);
+  font-family: "Noto Sans", Arial, "Segoe UI", Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+/* Khung thẻ form */
+.the-form {
+  max-width: 660px;
+  margin: 0 auto;
+  background: var(--surface);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 34px var(--shadow);
+}
+
+/* Đầu thẻ form */
+.the-form header {
+  padding: 20px 26px;
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.the-form h1 {
+  margin: 0 0 4px;
+  font-size: 22px;
+}
+
+.the-form header p {
+  margin: 0;
+  font-size: 13px;
+}
+
+form {
+  padding: 22px 26px 26px;
+}
+
+/* Hàng 2 cột */
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.truong {
+  margin-bottom: 16px;
+}
+
+.truong label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--label);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  font: inherit;
+  color: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+  border-color: var(--focus);
+}
+
+/* Hộp kiểm */
+.dong-dong-y {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.dong-dong-y input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--primary);
+}
+
+.dong-dong-y label {
+  font-size: 13px;
+}
+
+/* Hàng nút bấm */
+.dong-nut {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nut-gui {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.nut-nhap-lai {
+  background: var(--muted);
+  color: var(--label);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 16px 10px;
+  }
+
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  form {
+    padding: 18px 18px 22px;
+  }
+}

@@ -1,0 +1,84 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,700;1,400&subset=vietnamese&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: #0f172a;
+  color: #e2e8f0;
+  font-family: "Noto Sans", Arial, "Segoe UI", Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+/* Khung thư viện */
+.thu-vien {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.thu-vien header {
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+.thu-vien h1 {
+  margin: 0 0 6px;
+  font-size: 26px;
+  color: #e2e8f0;
+}
+
+.thu-vien header p {
+  margin: 0;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+/* Lưới 3 cột x 2 hàng */
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+/* Khung từng ảnh */
+figure {
+  margin: 0;
+  background: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Ảnh danh thắng: cùng cao 170px, không méo */
+figure img {
+  display: block;
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+figcaption {
+  padding: 10px 14px;
+  font-size: 13px;
+  color: #e2e8f0;
+}
+
+@media (max-width: 800px) {
+  .luoi-anh {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .luoi-anh {
+    grid-template-columns: 1fr;
+  }
+}
