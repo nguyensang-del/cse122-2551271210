@@ -8,8 +8,8 @@ ex01/
 ## Cài đặt & Chạy thử
 
 ```bash
-git clone https://github.com/Shusaura272/cse122-2551271201.git
-cd cse122-2551271201
+git clone https://github.com/nguyensang-del/cse122-2551271210.git
+cd cse122-2551271210
 npm start
 ```
 
