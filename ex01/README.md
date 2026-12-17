@@ -1,38 +1,44 @@
-# Bài 01: Trang thơ "Bốn mùa"
+# Bài 01: Trang thơ Bốn mùa
 
-Bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)** — Trường Đại học Thủy lợi (TLU).
+Bài thực hành môn CSE122, Trường Đại học Thủy lợi.
 
-## Mục tiêu & Đặc tả kỹ thuật
+## Giới thiệu
 
-- Cấu trúc HTML5 ngữ nghĩa, thẻ nội dung `640px` căn giữa.
-- Tiêu đề full-bleed, phân đoạn thơ rõ ràng với `<hr>` và Flexbox.
-- Hỗ trợ Responsive mobile và Dark Mode tự động.
+Bài thơ ba khổ trong khung căn giữa.
+
+## Nội dung chính
+
+- Cấu trúc bằng thẻ article
+- Tiêu đề trên nền màu
+- Các khổ thơ có màu riêng, ngăn cách bằng thẻ hr
+
+## Công nghệ sử dụng
+
+HTML5, CSS3
 
 ## Cấu trúc thư mục
 
+```
 ex01/
-├── index.html
 ├── css/
 │   └── style.css
+├── images/
+│   └── giao-dien.png
+├── index.html
 └── README.md
 ```
 
-## Cài đặt & Chạy thử
+## Cách chạy
 
-```bash
-git clone https://github.com/nguyensang-del/cse122-2551271210.git
-cd cse122-2551271210
-npm start
-```
+Mở `ex01/index.html` bằng trình duyệt, hoặc mở bằng VS Code rồi chọn "Open with Live Server".
 
-Mở trình duyệt tại `http://localhost:3000/ex01/` hoặc mở trực tiếp `ex01/index.html` bằng VS Code Live Server.
+## Ảnh giao diện
+
+![Giao diện bài 01](images/giao-dien.png)
 
 ## Tác giả
 
 - **Họ và tên:** Nguyễn Đình Sang
-- **MSSV:** `2551271210`
+- **MSSV:** 2551271210
 - **Email:** 2551271210@e.tlu.edu.vn
 - **Repository:** https://github.com/nguyensang-del/cse122-2551271210
-- **Demo trực tuyến:** https://github.io/nguyensang-del/cse122-2551271210/ex01/
-
-> **Cập nhật đối chiếu đặc tả (17/12/2026):** Đã rà soát toàn bộ tên tệp, tên lớp/ID, bảng màu và khả năng tương thích trình duyệt.
